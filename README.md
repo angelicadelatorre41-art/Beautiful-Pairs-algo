@@ -1,1 +1,1 @@
-# Beautiful-Pairs-algo
+# Beautiful-Pairs-algo The function counts how many elements A and B have in common using frequency maps. Since you can change exactly one element in B, the result increases by 1 if not all pairs match; otherwise, it decreases by 1 to maintain one required change.
